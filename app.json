@@ -10,8 +10,6 @@
     "ios": {
       "icon": "./assets/expo.icon"
     },
-    
-    "web": { "bundler": "metro", "output": "single" },
     "android": {
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
@@ -22,7 +20,8 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "output": "server",
+      "bundler": "metro",
+      "output": "single",
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
